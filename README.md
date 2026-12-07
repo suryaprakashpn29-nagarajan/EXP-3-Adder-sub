@@ -144,7 +144,8 @@ The design was compiled and simulated using Synopsys VCS, and the functionality 
 
 ### Output
 
-![Uploading experiment3.png…]()
+<img width="1920" height="1080" alt="experiment3" src="https://github.com/user-attachments/assets/66bfd051-37dc-47c6-a3da-b1208ee83229" />
+
 
 ### Viva-Voce Questions
 
